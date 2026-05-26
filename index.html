@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luminary Studio — Digital Experiences</title>
+  <meta name="description" content="Luminary Studio crafts extraordinary digital experiences through design, technology, and imagination.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+
+  <link rel="stylesheet" href="main.css">
+
+  <!-- Three.js importmap — CDN replaces local ../build/ and ./jsm/ paths -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://esm.sh/three@0.176.0",
+      "three/addons/": "https://esm.sh/three@0.176.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ── THREE.JS TERRAIN CONTAINER (fixed, full-screen background) ── -->
+  <div id="container"></div>
+
+  <!-- ── NAV ── -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-mark">✦</span>
+        <span class="logo-text">Luminary</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact" class="nav-cta">Get Started</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── SITE CONTENT OVERLAY ── -->
+  <div id="site-content">
+
+    <!-- ── HERO ── -->
+    <section id="hero" class="section">
+      <div class="section-inner hero-inner">
+        <p class="eyebrow reveal-item">Creative Studio ✦ Est. 2019</p>
+        <h1 class="hero-title reveal-item">
+          Where Vision<br><em>Meets Reality</em>
+        </h1>
+        <p class="hero-sub reveal-item">
+          We craft digital experiences that transcend the ordinary — blending art,<br>technology, and strategy into work that moves people.
+        </p>
+        <div class="hero-actions reveal-item">
+          <a href="#services" class="btn btn-primary" id="hero-cta">Explore Our Work</a>
+          <a href="#about" class="btn btn-ghost">Our Story</a>
+        </div>
+        <div class="scroll-hint reveal-item">
+          <span>Scroll to explore</span>
+          <div class="scroll-line"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── ABOUT ── -->
+    <section id="about" class="section">
+      <div class="section-inner">
+        <p class="eyebrow reveal-item">About Us</p>
+        <div class="about-grid">
+          <div class="glass-card about-card reveal-item">
+            <h2>Designed to<br><em>inspire</em></h2>
+            <p>We are a boutique creative studio passionate about crafting digital experiences that captivate and convert. Our team of designers, developers, and strategists collaborate to bring ambitious visions to life.</p>
+            <p>Founded in 2019, we have partnered with brands across the globe — from ambitious startups to Fortune 500 companies — always with the same commitment: work that makes you feel something.</p>
+          </div>
+          <div class="stats-grid reveal-item">
+            <div class="glass-card stat-card">
+              <div class="stat-top"><span class="stat-num" data-target="5">0</span><span class="stat-unit">+</span></div>
+              <span class="stat-label">Years of Excellence</span>
+            </div>
+            <div class="glass-card stat-card">
+              <div class="stat-top"><span class="stat-num" data-target="240">0</span><span class="stat-unit">+</span></div>
+              <span class="stat-label">Happy Clients</span>
+            </div>
+            <div class="glass-card stat-card">
+              <div class="stat-top"><span class="stat-num" data-target="512">0</span><span class="stat-unit">+</span></div>
+              <span class="stat-label">Projects Delivered</span>
+            </div>
+            <div class="glass-card stat-card">
+              <div class="stat-top"><span class="stat-num" data-target="98">0</span><span class="stat-unit">%</span></div>
+              <span class="stat-label">Client Satisfaction</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SERVICES ── -->
+    <section id="services" class="section">
+      <div class="section-inner">
+        <p class="eyebrow reveal-item">What We Do</p>
+        <h2 class="section-title reveal-item">Our <em>Services</em></h2>
+        <div class="services-grid">
+          <div class="glass-card service-card reveal-item">
+            <div class="service-icon">✦</div>
+            <h3>Brand Identity</h3>
+            <p>We create visual systems that communicate your values with clarity and elegance — logos, typography, colour, and beyond.</p>
+            <ul class="tag-list"><li>Logo Design</li><li>Brand Guidelines</li><li>Visual Systems</li></ul>
+          </div>
+          <div class="glass-card service-card reveal-item" data-delay="120">
+            <div class="service-icon">◈</div>
+            <h3>Digital Experiences</h3>
+            <p>From landing pages to complex web applications, we build digital products that feel intuitive, beautiful, and fast.</p>
+            <ul class="tag-list"><li>Web Design</li><li>UI/UX</li><li>Development</li></ul>
+          </div>
+          <div class="glass-card service-card reveal-item" data-delay="240">
+            <div class="service-icon">◉</div>
+            <h3>Motion & 3D</h3>
+            <p>We bring stories to life through animation, motion graphics, and immersive 3D environments that captivate audiences.</p>
+            <ul class="tag-list"><li>Motion Graphics</li><li>3D Scenes</li><li>Interaction Design</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PROCESS ── -->
+    <section id="process" class="section">
+      <div class="section-inner">
+        <p class="eyebrow reveal-item">How We Work</p>
+        <h2 class="section-title reveal-item">Our <em>Process</em></h2>
+        <div class="process-grid">
+          <div class="glass-card process-card reveal-item">
+            <span class="step-num">01</span>
+            <h3>Discover</h3>
+            <p>We deeply understand your goals, audience, and competitive landscape through workshops and research.</p>
+          </div>
+          <div class="glass-card process-card reveal-item" data-delay="100">
+            <span class="step-num">02</span>
+            <h3>Design</h3>
+            <p>Our designers translate insights into visual concepts — moodboards, wireframes, and high-fidelity prototypes.</p>
+          </div>
+          <div class="glass-card process-card reveal-item" data-delay="200">
+            <span class="step-num">03</span>
+            <h3>Develop</h3>
+            <p>Engineers bring designs to life with clean, performant code — pixel perfect and optimised for every device.</p>
+          </div>
+          <div class="glass-card process-card reveal-item" data-delay="300">
+            <span class="step-num">04</span>
+            <h3>Deliver</h3>
+            <p>We launch, monitor, and iterate — ensuring your product performs beautifully from day one.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TESTIMONIALS ── -->
+    <section id="testimonials" class="section">
+      <div class="section-inner">
+        <p class="eyebrow reveal-item">Kind Words</p>
+        <h2 class="section-title reveal-item">What Clients <em>Say</em></h2>
+        <div class="testimonials-grid">
+          <div class="glass-card testimonial-card reveal-item">
+            <div class="quote-mark">"</div>
+            <p class="quote-text">Luminary completely transformed our brand. The attention to detail and depth of creative thinking blew us away. Our conversion rate jumped 40% post-launch.</p>
+            <div class="quote-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #c4956a, #a06851)">A</div>
+              <div><strong>Amara Osei</strong><span>CEO, Arkon Digital</span></div>
+            </div>
+          </div>
+          <div class="glass-card testimonial-card reveal-item" data-delay="150">
+            <div class="quote-mark">"</div>
+            <p class="quote-text">Working with Luminary felt effortless. They understood our vision from day one and delivered something far beyond what we imagined. Truly exceptional team.</p>
+            <div class="quote-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #d4a574, #8b5e3c)">S</div>
+              <div><strong>Sofia Reinholt</strong><span>Head of Product, Verda Labs</span></div>
+            </div>
+          </div>
+          <div class="glass-card testimonial-card reveal-item" data-delay="300">
+            <div class="quote-mark">"</div>
+            <p class="quote-text">The 3D web experience they built for our product launch was stunning. Engagement metrics doubled. We've since brought them on as our go-to creative partner.</p>
+            <div class="quote-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #e8b89a, #7a4a35)">J</div>
+              <div><strong>James Thornton</strong><span>Marketing Director, Altitude Co.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CONTACT ── -->
+    <section id="contact" class="section">
+      <div class="section-inner contact-inner">
+        <p class="eyebrow reveal-item">Let's Talk</p>
+        <h2 class="section-title reveal-item">Start Your <em>Journey</em></h2>
+        <p class="contact-sub reveal-item">Have a project in mind? We'd love to hear about it. Drop us a line and we'll be in touch within 24 hours.</p>
+        <form class="glass-card contact-form reveal-item" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Alex Johnson" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="alex@company.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Tell Us About Your Project</label>
+            <textarea id="message" name="message" rows="4" placeholder="We're looking to redesign our brand and build a new website..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="form-submit">Send Message ✦</button>
+        </form>
+        <p class="contact-alt reveal-item">Or reach us directly at <a href="mailto:hello@luminary.studio">hello@luminary.studio</a></p>
+      </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer id="footer">
+      <div class="footer-inner">
+        <span class="nav-logo"><span class="logo-mark">✦</span> Luminary</span>
+        <p>© 2026 Luminary Studio. Crafted with care.</p>
+        <div class="footer-links">
+          <a href="#">Privacy</a>
+          <a href="#">Twitter</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+  </div><!-- /#site-content -->
+
+  <!-- ── THREE.JS TERRAIN SCENE (exact original code, CDN imports via importmap) ── -->
+  <script type="module" src="scene.js"></script>
+
+  <script type="module" src="scroll.js"></script>
+  <script type="module" src="ui.js"></script>
+</body>
+</html>
